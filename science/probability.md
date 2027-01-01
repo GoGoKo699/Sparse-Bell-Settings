@@ -6,7 +6,7 @@
 
 Write qₗ for the probability that the [path test](completion.md) fails on one simple cycle of length ℓ, with ℓ fresh uniform axes. Equivalently integrate its zero-one indicator against the product of ℓ normalized spherical area measures. For every fixed 0 < c ≤ 1.0001, the limiting probability that no local completion exists is
 
-> `1 − exp(−Λ),      Λ = Σ over even ℓ ≥ 4 of c^ℓ qₗ / ℓ.`
+> 1 − exp(−Λ),      Λ = Σ over even ℓ ≥ 4 of c\^ℓ qₗ / ℓ.
 
 The sum is positive and finite. Four coplanar CHSH-optimal directions violate strictly, hence so does a set of positive spherical measure. On a path, revealing directions one at a time gives independent d uniform on [0,1/2] because a fresh scalar product is uniform on [−1,1]. A violating cycle requires S < 1 regardless of its preferred parity. Ignoring its closing edge gives qₗ ≤ 2^(ℓ−1)/(ℓ−1)! by a simplex volume bound.
 
@@ -18,11 +18,11 @@ Starting at u₀ = 1, a neighbor sends support past its parent if at least one o
 
 Suppose v branch vertices remain. At least h = ceil(3v/2) distinct internally disjoint paths connect them. Choose any h and orient each. Conditional on the branch axes, a candidate path with k internal vertices has at most n^k choices of internal labels, after its ordered endpoints are specified. Its probability of being present and having S < 1 is at most
 
-> `(c/n)^(k+1) 2^k / k!.`
+> (c/n)\^(k+1) 2\^k / k!.
 
 Ignore the last edge cost for this bound. Internal axes on distinct paths are independent and the paths use disjoint edge sets. This argument includes a path returning to its starting vertex. Count only valid simple paths or loops when applying the probability bound, then overcount their label choices. Summing over k gives K/n per ordered endpoint pair, where K = c exp(2c). Divide by h! because every unordered collection has at least that many ordered descriptions. A union bound for this v is at most
 
-> `(2en/v)^v (e v² K/(nh))^h  ≤  [300 √(v/n)]^v`
+> (2en/v)\^v (e v² K/(nh))\^h  ≤  \[300 √(v/n)\]\^v
 
 for v ≤ δn in the stated range. The bracket is at most 0.3 and tends to zero for fixed v. Summing by dominated convergence rules out every nonempty residual branched graph. The argument never assumes that the paths selected by the deletion procedure are independent.
 
