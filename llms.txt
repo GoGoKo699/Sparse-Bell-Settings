@@ -1,0 +1,12 @@
+# Bell nonlocality from a sparse table of settings
+
+Two laboratories each have n random spin settings. If they know only a random selection of setting pairs, when can they rule out every local explanation?
+Even just above the point where a giant connected component appears, a random table of singlet correlations has a positive limiting probability of admitting a local model. Violating cycles give the exact limiting law there.
+Each cross pair is retained independently with probability c/n. We study exact probability tables and independent uniform directions on the sphere. The two sufficient ranges leave the intermediate transition open.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/completion.md — the parity constraints that let us delete paths
+- science/probability.md — the limiting cycle law and a collective witness
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
